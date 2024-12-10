@@ -2,7 +2,7 @@
 
 A physics-themed version of the popular 2048 puzzle game, where you collide elementary particles to generate the Higgs Boson! This game combines the addictive gameplay of 2048 with particle physics concepts, making it both fun and educational.
 
-**Play it here:** [http://tropicalamoeba.com/LHC](http://tropicalamoeba.com/LHC)
+![2048](https://raw.githubusercontent.com/0x0Zeus/2048/master/2048.png)
 
 ## 🎮 Game Overview
 
